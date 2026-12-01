@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/pixel-header.svg" width="100%" alt="Pixel art banner introducing Shivam Jain as an AI/ML engineer and full-stack developer" />
+<img src="./assets/pixel-header.gif" width="100%" alt="Pixel art banner with a small dog chasing a ball around the border" />
 
 <h2>⚡ Building intelligent systems for a better digital future</h2>
 
