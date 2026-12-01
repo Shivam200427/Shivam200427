@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/pixel-header.gif" width="100%" alt="Pixel art banner with a small dog chasing a ball around the border" />
+<img src="./assets/pixel-header.gif" width="100%" alt="Small white pixel-art dog slowly exploring and sniffing around the banner border" />
 
 <h2>⚡ Building intelligent systems for a better digital future</h2>
 
