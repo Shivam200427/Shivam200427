@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
+  <title id="title">Shivam Jain — pixel art profile banner</title>
+  <desc id="desc">Retro pixel-art banner with a friendly AI robot, a starry grid, and Shivam Jain's AI and full-stack developer profile.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#263746" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" fill="#101820"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <rect x="12" y="12" width="1176" height="296" fill="none" stroke="#f4c95d" stroke-width="4"/>
+
+  <g fill="#f4c95d">
+    <rect x="44" y="44" width="8" height="8"/><rect x="76" y="76" width="8" height="8"/>
+    <rect x="1092" y="52" width="8" height="8"/><rect x="1124" y="84" width="8" height="8"/>
+    <rect x="1036" y="244" width="8" height="8"/><rect x="1076" y="212" width="8" height="8"/>
+    <rect x="116" y="244" width="8" height="8"/><rect x="60" y="212" width="8" height="8"/>
+  </g>
+  <g fill="#73fbd3">
+    <rect x="164" y="70" width="8" height="8"/><rect x="196" y="102" width="8" height="8"/>
+    <rect x="1000" y="100" width="8" height="8"/><rect x="1032" y="132" width="8" height="8"/>
+  </g>
+
+  <g transform="translate(104 90)">
+    <rect x="56" y="0" width="16" height="16" fill="#73fbd3"/>
+    <rect x="40" y="16" width="48" height="16" fill="#73fbd3"/>
+    <rect x="24" y="32" width="80" height="64" fill="#73fbd3"/>
+    <rect x="40" y="48" width="16" height="16" fill="#101820"/>
+    <rect x="72" y="48" width="16" height="16" fill="#101820"/>
+    <rect x="48" y="72" width="32" height="8" fill="#101820"/>
+    <rect x="8" y="48" width="16" height="32" fill="#f4c95d"/>
+    <rect x="104" y="48" width="16" height="32" fill="#f4c95d"/>
+    <rect x="40" y="96" width="16" height="24" fill="#9b5de5"/>
+    <rect x="72" y="96" width="16" height="24" fill="#9b5de5"/>
+    <rect x="8" y="120" width="112" height="8" fill="#f4c95d"/>
+    <rect x="0" y="128" width="128" height="8" fill="#f4c95d"/>
+  </g>
+
+  <g font-family="'Courier New',monospace" font-weight="700">
+    <text x="332" y="142" fill="#f5f0e8" font-size="58" letter-spacing="2">SHIVAM JAIN</text>
+    <rect x="336" y="164" width="480" height="4" fill="#9b5de5"/>
+    <text x="336" y="207" fill="#73fbd3" font-size="21" letter-spacing="2">AI / ML ENGINEER</text>
+    <text x="336" y="242" fill="#f4c95d" font-size="18" letter-spacing="1">FULL-STACK DEVELOPER  //  PLAYER 01</text>
+  </g>
+
+  <g fill="#f5f0e8">
+    <rect x="952" y="158" width="8" height="8"/><rect x="976" y="182" width="8" height="8"/>
+    <rect x="936" y="198" width="8" height="8"/><rect x="1000" y="222" width="8" height="8"/>
+  </g>
+</svg>

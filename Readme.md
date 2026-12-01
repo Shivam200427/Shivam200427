@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:111827,70:312e81,100:06b6d4&height=220&section=header&text=SHIVAM%20JAIN&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20ENGINEER%20%20%E2%80%A2%20%20FULL-STACK%20DEVELOPER&descAlignY=62&descSize=17&descColor=67e8f9" width="100%" alt="Shivam Jain neon banner" />
-
-<img src="./assets/premium-orbit.svg" width="100%" alt="Abstract AI systems orbit graphic" />
+<img src="./assets/pixel-header.svg" width="100%" alt="Pixel art banner introducing Shivam Jain as an AI/ML engineer and full-stack developer" />
 
 <h2>⚡ Building intelligent systems for a better digital future</h2>
 
@@ -11,9 +9,9 @@
 </p>
 
 <p>
-  <a href="mailto:shivamjainqwer@gmail.com"><img src="https://img.shields.io/badge/EMAIL-06b6d4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://linkedin.com/in/shivam-jain-966461319"><img src="https://img.shields.io/badge/LINKEDIN-2563eb?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/Shivam200427"><img src="https://img.shields.io/badge/GITHUB-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:shivamjainqwer@gmail.com"><img src="https://img.shields.io/badge/EMAIL-73FBD3?style=flat-square&logo=gmail&logoColor=101820" alt="Email" /></a>
+  <a href="https://linkedin.com/in/shivam-jain-966461319"><img src="https://img.shields.io/badge/LINKEDIN-9B5DE5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/Shivam200427"><img src="https://img.shields.io/badge/GITHUB-F4C95D?style=flat-square&logo=github&logoColor=101820" alt="GitHub" /></a>
 </p>
 
 <p><code>STATUS: OPEN TO AI/ML & DATA ANALYTICS OPPORTUNITIES</code> 🚀</p>
@@ -40,7 +38,7 @@
 
 <div align="center">
 
-## `02` — SYSTEM CAPABILITIES
+## `02` — SKILL TREE
 
 <table>
   <tr>
@@ -55,7 +53,7 @@
 
 <div align="center">
 
-## `03` — NEON TECH MATRIX
+## `03` — PIXEL TECH STACK
 
 <p><em>My toolkit for designing, training, shipping, and improving intelligent products.</em></p>
 
@@ -96,7 +94,7 @@
 
 <div align="center">
 
-## `04` — FEATURED BUILDS
+## `04` — PROJECT SELECT
 
 </div>
 
