@@ -100,22 +100,24 @@
 
 </div>
 
-### 🫁 [Caryaai](https://caryaai.streamlit.app) · Thoracic Disease Detection
-> Deep learning system for detecting and classifying **14 thoracic diseases** from chest X-rays.
-
-`PyTorch` `TensorFlow` `OpenCV` `Grad-CAM` `Streamlit`
-
-### 😶 EmotionI · Multimodal Emotion Recognition
-> AI system combining **facial expressions, speech, and text** to understand human emotion.
-
-`Python` `Flask` `OpenCV` `TensorFlow` `NLTK` `JavaScript`
-
-### 🔐 Security Analytics Authentication
-> Intelligent authentication using **IP geolocation, device fingerprinting, risk scoring, and behavioural analytics**.
-
-`Python` `Flask` `SQL` `Google Maps API` `MaxMind GeoIP`
-
-### 🧘 Project Serenity · Smart India Hackathon
-> AI-powered mental wellness experience with sentiment analysis, mood tracking, and mindfulness support.
-
-`Python` `TensorFlow` `NLTK` `Flask` `JavaScript`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🫁 <a href="https://caryaai.streamlit.app">CaryaAI</a> · Thoracic Disease Detection</h3>
+      <p>Detects and classifies <strong>14 thoracic diseases</strong> from chest X-rays.</p>
+      <code>PyTorch</code> <code>TensorFlow</code> <code>OpenCV</code> <code>Grad-CAM</code> <code>Streamlit</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>😶 EmotionI · Multimodal Emotion Recognition</h3>
+      <p>Combines <strong>facial expressions, speech, and text</strong> to understand human emotion.</p>
+      <code>Python</code> <code>Flask</code> <code>OpenCV</code> <code>TensorFlow</code> <code>NLTK</code> <code>JavaScript</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🔐 Security Analytics Authentication</h3>
+      <p>Intelligent authentication with <strong>IP geolocation, device fingerprinting, risk scoring, and behavioural analytics</strong>.</p>
+      <code>Python</code> <code>Flask</code> <code>SQL</code> <code>Google Maps API</code> <code>MaxMind GeoIP</code>
+    </td>
+  </tr>
+</table>
